@@ -1,0 +1,21 @@
+============================================================
+ATELIER — Brochure & Reference Pricing (Sample Edition)
+============================================================
+
+1. Products
+- Signature Edition · No.01 — $48 / unit (Ships in 24–48h)
+- Curated Gift Set · No.02 — $85 / set (Dispatches in 48h)
+
+2. Services
+- Visual Identity & Page Design — $180 / project (5–7 business days)
+- 1-on-1 Advisory Session — $125 / session (Within 3 days)
+
+3. Packages
+- Launch Essentials Package — $280 / package (7–10 business days)
+- Quarterly Care Retainer — $380 / quarter (Immediate kickoff)
+
+4. Contact (Sample — update in public/site-config.js)
+WeChat: atelier_contact
+Email: hello@example.com
+Phone: +86 138-0000-0000
+Hours: Mon–Fri, 09:30 – 20:00 (CST)

@@ -1,0 +1,14 @@
+{
+  "name": "my-commerce-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "面向商业展示与商品/服务询价的静态网站，部署于 Cloudflare Pages",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
