@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>序物 · ATELIER — 精选产品与定制服务</title>
+    <meta
+      name="description"
+      content="序物 ATELIER：精选产品、定制服务与组合方案展示，支持中英文切换、意向清单与一键询价。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- 顶部极简公告栏 -->
+    <div class="announcement-bar" role="region" aria-label="Announcement">
+      <div class="container announcement-inner">
+        <span id="announcementText"></span>
+        <a href="#contact" class="announcement-link" id="announcementLink"></a>
+      </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brandLink" aria-label="ATELIER">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+              <rect x="2" y="2" width="28" height="28" rx="4" stroke="currentColor" stroke-width="1.4" />
+              <circle cx="16" cy="16" r="6.2" stroke="currentColor" stroke-width="1.4" />
+              <line x1="16" y1="6" x2="16" y2="26" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong id="brandName">序物 · ATELIER</strong>
+            <small id="brandTagline">CURATED GOODS &amp; STUDIO SERVICES</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#catalog" id="navCatalog"></a>
+          <a href="#process" id="navProcess"></a>
+          <a href="#reviews" id="navReviews"></a>
+          <a href="#faq" id="navFaq"></a>
+          <a href="#contact" id="navContact"></a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn is-active" data-lang="zh" aria-pressed="true">中</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+
+          <button
+            type="button"
+            class="inquiry-trigger"
+            id="openInquiryBtn"
+            aria-label="Open inquiry list"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="inquiry-label" id="inquiryTriggerLabel"></span>
+            <span class="badge-count" id="inquiryCount">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <line x1="4" y1="8" x2="20" y2="8"></line>
+              <line x1="4" y1="16" x2="20" y2="16"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav" hidden>
+        <a href="#catalog" id="mNavCatalog"></a>
+        <a href="#process" id="mNavProcess"></a>
+        <a href="#reviews" id="mNavReviews"></a>
+        <a href="#faq" id="mNavFaq"></a>
+        <a href="#contact" id="mNavContact"></a>
+        <div class="mobile-lang-row">
+          <span id="mobileLangLabel"></span>
+          <div class="lang-switch" role="group" aria-label="Mobile language switcher">
+            <button type="button" class="lang-btn is-active" data-lang="zh" aria-pressed="true">中</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero 首屏：画廊编辑感布局 -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy fade-up">
+            <span class="eyebrow" id="heroEyebrow"></span>
+            <h1 id="heroTitle"></h1>
+            <p class="hero-subtitle" id="heroSubtitle"></p>
+            <div class="hero-cta">
+              <a href="#catalog" class="btn btn-primary" id="heroPrimaryCta"></a>
+              <a
+                href="downloads/catalog-zh.txt"
+                download="Atelier-Catalog-ZH.txt"
+                class="btn btn-secondary"
+                id="heroDownloadLink"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span id="heroDownloadLabel"></span>
+              </a>
+            </div>
+            <ul class="trust-list" id="trustList"></ul>
+          </div>
+
+          <div class="hero-visual fade-up fade-delay" aria-hidden="true">
+            <div class="editorial-frame">
+              <div class="editorial-art" id="heroArt"></div>
+              <div class="editorial-caption">
+                <div>
+                  <span class="caption-index" id="heroCardIndex"></span>
+                  <strong id="heroCardTitle"></strong>
+                </div>
+                <span class="caption-note" id="heroCardSub"></span>
+              </div>
+              <div class="hero-metrics" id="heroMetrics"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 目录 -->
+      <section class="section" id="catalog">
+        <div class="container">
+          <div class="section-header section-header-split">
+            <div>
+              <span class="section-kicker" id="catalogKicker"></span>
+              <h2 id="catalogTitle"></h2>
+            </div>
+            <p class="section-desc" id="catalogDesc"></p>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div class="filter-tabs" id="filterTabs" role="tablist"></div>
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"></circle>
+                <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+              </svg>
+              <input type="search" id="searchInput" autocomplete="off" />
+            </label>
+          </div>
+
+          <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+          <div class="empty-state" id="emptyState" hidden>
+            <p id="emptyStateText"></p>
+            <button type="button" class="btn btn-secondary btn-sm" id="resetFilterBtn"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 合作流程 -->
+      <section class="section section-alt" id="process">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="section-kicker" id="processKicker"></span>
+            <h2 id="processTitle"></h2>
+            <p class="section-desc" id="processDesc"></p>
+          </div>
+          <div class="process-grid" id="processGrid"></div>
+        </div>
+      </section>
+
+      <!-- 客户评价 -->
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-header section-header-center">
+            <span class="section-kicker" id="reviewsKicker"></span>
+            <h2 id="reviewsTitle"></h2>
+            <p class="section-desc" id="reviewsDesc"></p>
+          </div>
+          <div class="reviews-grid" id="reviewsGrid"></div>
+        </div>
+      </section>
+
+      <!-- 常见问题 -->
+      <section class="section section-alt" id="faq">
+        <div class="container container-narrow">
+          <div class="section-header section-header-center">
+            <span class="section-kicker" id="faqKicker"></span>
+            <h2 id="faqTitle"></h2>
+          </div>
+          <div class="faq-list" id="faqList"></div>
+        </div>
+      </section>
+
+      <!-- 联系与询价 -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-copy">
+              <span class="section-kicker section-kicker-light" id="contactKicker"></span>
+              <h2 id="contactTitle"></h2>
+              <p id="contactDesc"></p>
+              <div class="contact-actions">
+                <button type="button" class="btn btn-light" id="copyWechatBtn"></button>
+                <a
+                  href="downloads/catalog-zh.txt"
+                  download="Atelier-Catalog-ZH.txt"
+                  class="btn btn-outline-light"
+                  id="contactDownloadLink"
+                ></a>
+              </div>
+            </div>
+
+            <div class="contact-details" id="contactDetails"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p id="footerCopy"></p>
+        <p class="footer-note" id="footerNote"></p>
+      </div>
+    </footer>
+
+    <!-- 详情弹窗 -->
+    <div class="modal-backdrop" id="detailModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-panel">
+        <button type="button" class="icon-close" id="closeModalBtn" aria-label="Close">×</button>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- 意向清单抽屉 -->
+    <div class="drawer-backdrop" id="inquiryDrawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <div>
+            <h3 id="drawerTitle"></h3>
+            <p class="drawer-subtitle" id="drawerSubtitle"></p>
+          </div>
+          <button type="button" class="icon-close" id="closeDrawerBtn" aria-label="Close">×</button>
+        </div>
+
+        <div class="drawer-content" id="drawerContent"></div>
+
+        <div class="drawer-footer">
+          <div class="drawer-total">
+            <span id="drawerTotalLabel"></span>
+            <strong id="drawerTotalPrice"></strong>
+          </div>
+          <p class="drawer-hint" id="drawerHint"></p>
+          <div class="drawer-buttons">
+            <button type="button" class="btn btn-primary btn-block" id="copyInquiryBtn"></button>
+            <button type="button" class="btn btn-ghost btn-block" id="clearInquiryBtn"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 轻量提示 -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="site-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
