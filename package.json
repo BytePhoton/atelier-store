@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "wrangler pages dev public",
     "deploy": "wrangler deploy",
+    "deploy:github": "git subtree push --prefix public origin gh-pages",
     "preview": "wrangler dev"
   },
   "devDependencies": {

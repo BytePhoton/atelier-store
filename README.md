@@ -2,7 +2,9 @@
 
 一个克制、有设计感的响应式双语（中文 / English）商业展示与询价网站模板，托管于 **Cloudflare Pages / Workers**（免费商用，静态流量不限额度）。
 
-- 线上地址：`https://zxcvbnfdsa-store.my-commerce-site.workers.dev`
+- Cloudflare 线上地址：`https://zxcvbnfdsa-store.my-commerce-site.workers.dev`
+- GitHub Pages 线上地址（0 元免域名）：`https://bytephoton.github.io/atelier-store/`
+- GitHub 仓库：`https://github.com/BytePhoton/atelier-store`
 
 ## 主要特性
 
@@ -18,7 +20,11 @@
 3. 保存后在项目目录运行：
 
 ```powershell
+# 更新到 Cloudflare Workers / Pages
 npm run deploy
+
+# 更新到 GitHub Pages（先提交 git 修改）
+npm run deploy:github
 ```
 
 几秒钟后线上网站即自动更新。
